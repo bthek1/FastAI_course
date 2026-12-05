@@ -7,7 +7,7 @@ Docs: https://bthek1.github.io/fastAIcourse/learner.html.md"""
 # %% auto #0
 __all__ = ['Learner', 'CancelFitException', 'CancelBatchException', 'CancelEpochException', 'Callback', 'run_cbs', 'CompletionCB',
            'get_model', 'SingleBatchCB', 'Metric', 'Accuracy', 'to_cpu', 'MetricsCB', 'DeviceCB', 'TrainCB',
-           'ProgressCB', 'with_cbs', 'TrainLearner', 'MomentumLearner', 'LRFinderCB', 'lr_find']
+           'ProgressCB', 'with_cbs', 'TrainLearner', 'MomentumLearner', 'LRFinderCB']
 
 # %% ../nbs/190_learner.ipynb #7e8f8491
 import math,torch,matplotlib.pyplot as plt
@@ -20,7 +20,7 @@ from copy import copy
 from torch import optim
 import torch.nn.functional as F
 
-from .conv import *
+from .convolutions import *
 
 from fastprogress import progress_bar,master_bar
 
@@ -31,7 +31,7 @@ from contextlib import contextmanager
 from torch import nn,tensor
 from datasets import load_dataset,load_dataset_builder
 from .datasets import *
-from .conv import *
+from .convolutions import *
 import logging
 from fastcore.test import test_close
 

@@ -12,7 +12,7 @@ __all__ = ['SGD', 'Momentum', 'RMSProp', 'Adam', 'sched_lrs', 'BaseSchedCB', 'Ba
 import torch
 
 from .datasets import *
-from .conv import *
+from .convolutions import *
 from .learner import *
 from .activations import *
 from .init import *

@@ -29,7 +29,7 @@ from torcheval.metrics import MulticlassAccuracy
 from datasets import load_dataset,load_dataset_builder
 
 from .datasets import *
-from .conv import *
+from .convolutions import *
 from .learner import *
 from .activations import *
 from .init import *
